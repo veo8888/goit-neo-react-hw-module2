@@ -1,0 +1,10 @@
+.conteiner {
+  margin: 80px;
+}
+
+hr {
+  width: 50%;
+  height: 1px;
+  border: none;
+  background-color: blue;
+}

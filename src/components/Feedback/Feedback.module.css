@@ -1,0 +1,23 @@
+.feedback {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.good {
+  text-decoration: underline rgb(0, 255, 0) 3px;
+}
+
+.neutral {
+  text-decoration: underline yellow 3px;
+}
+
+.bad {
+  text-decoration: underline rgb(255, 0, 0) 3px;
+}
+
+.positive {
+  text-decoration: underline 3px;
+}

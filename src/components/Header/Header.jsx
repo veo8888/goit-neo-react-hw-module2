@@ -13,7 +13,7 @@ export function Header({ theme, toggle }) {
       <nav className={styles.nav}>
         <p>
           <a className={styles.title} href="#">
-            HOMEWORK-01
+            HOMEWORK-02
           </a>
         </p>
       </nav>
